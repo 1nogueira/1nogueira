@@ -103,7 +103,7 @@
         x="24"
         y="52"
         class="number"
-      >142</text>
+      >143</text>
 
       <text
         x="24"
@@ -166,7 +166,7 @@
         x="300"
         y="52"
         class="number"
-      >0</text>
+      >1</text>
 
       <text
         x="300"
@@ -220,12 +220,12 @@
     
 
   <polygon
-    points="405,77 405.0,77.0 434.5,77.0 464.1,77.0 493.6,74.3 523.2,73.8 552.7,76.5 582.3,77.0 611.8,72.9 641.4,77.0 670.9,27.0 700.5,73.4 730.0,77.0 730,77"
+    points="405,77 405.0,77.0 434.5,77.0 464.1,74.3 493.6,73.8 523.2,76.5 552.7,77.0 582.3,72.9 611.8,77.0 641.4,27.0 670.9,73.4 700.5,76.5 730.0,77.0 730,77"
     fill="url(#area)"
   />
 
   <polyline
-    points="405.0,77.0 434.5,77.0 464.1,77.0 493.6,74.3 523.2,73.8 552.7,76.5 582.3,77.0 611.8,72.9 641.4,77.0 670.9,27.0 700.5,73.4 730.0,77.0"
+    points="405.0,77.0 434.5,77.0 464.1,74.3 493.6,73.8 523.2,76.5 552.7,77.0 582.3,72.9 611.8,77.0 641.4,27.0 670.9,73.4 700.5,76.5 730.0,77.0"
     fill="none"
     stroke="#ff3131"
     stroke-width="2"
@@ -249,84 +249,84 @@
         y="99"
         text-anchor="middle"
         class="month"
-      >dec</text>
+      >jan</text>
     
       <text
         x="434.5"
         y="99"
         text-anchor="middle"
         class="month"
-      >jan</text>
+      >feb</text>
     
       <text
         x="464.1"
         y="99"
         text-anchor="middle"
         class="month"
-      >feb</text>
+      >mar</text>
     
       <text
         x="493.6"
         y="99"
         text-anchor="middle"
         class="month"
-      >mar</text>
+      >apr</text>
     
       <text
         x="523.2"
         y="99"
         text-anchor="middle"
         class="month"
-      >apr</text>
+      >may</text>
     
       <text
         x="552.7"
         y="99"
         text-anchor="middle"
         class="month"
-      >may</text>
+      >jun</text>
     
       <text
         x="582.3"
         y="99"
         text-anchor="middle"
         class="month"
-      >jun</text>
+      >jul</text>
     
       <text
         x="611.8"
         y="99"
         text-anchor="middle"
         class="month"
-      >jul</text>
+      >aug</text>
     
       <text
         x="641.4"
         y="99"
         text-anchor="middle"
         class="month"
-      >aug</text>
+      >sep</text>
     
       <text
         x="670.9"
         y="99"
         text-anchor="middle"
         class="month"
-      >sep</text>
+      >oct</text>
     
       <text
         x="700.5"
         y="99"
         text-anchor="middle"
         class="month"
-      >oct</text>
+      >nov</text>
     
       <text
         x="730.0"
         y="99"
         text-anchor="middle"
         class="month"
-      >nov</text>
+      >dec</text>
     
 
 </svg>
